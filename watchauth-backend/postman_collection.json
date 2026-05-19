@@ -1,0 +1,166 @@
+{
+  "info": {
+    "name": "WatchAuth Backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Mint Watch",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{jwt_token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"serialNo\": \"SN123\",\n  \"model\": \"Rolex Submariner\",\n  \"nfcHash\": \"<64-char-sha256-hex>\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/watches/mint",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "watches",
+            "mint"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transfer Watch",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{jwt_token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"newOwner\": \"customer-123\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/watches/{{watchId}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "watches",
+            "{{watchId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Watch",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{jwt_token}}"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/api/watches/{{watchId}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "watches",
+            "{{watchId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get All Watches",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{jwt_token}}"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/api/watches",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "watches"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Verify NFC",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{jwt_token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"watchId\": \"{{watchId}}\",\n  \"nonce\": \"random-nonce\",\n  \"nfcResponse\": \"<sha256-nonce-plus-signedResponse>\",\n  \"phoneId\": \"demo-phone\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/verify",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "verify"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "jwt_token",
+      "value": ""
+    },
+    {
+      "key": "watchId",
+      "value": ""
+    }
+  ]
+}
+

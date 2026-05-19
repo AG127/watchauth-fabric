@@ -1,0 +1,602 @@
+﻿--------- beginning of system
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/vendor/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/system_ext/overlay/framework_res_overlay_Network.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/odm/overlay/android_framework_res_overlay.display.odm.21851.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/android_framework_res_overlay.display.product.21851.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/aon_framework_res_overlay.display.product.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/android_framework_res_rro_export_oneplus.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/system_ext/overlay/ConnectivityBaseOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/system_ext/overlay/OplusFrameworkBluetoothResource.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /system/app/mediatek-res/mediatek-res.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /system_ext/framework/oplus-framework-res.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/oplus_framework_res_rro_oneplus.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/base.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforbodytracking.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforexpressionfitting.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforfacewave.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforhairsegmentation.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforhandtracking.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforpersonsegmentation.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforunifiedtargettracking.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_config.xxhdpi.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_executorch.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_heliumcore.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_heliumiab.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_heliumiabexp.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_i18n_en_GB.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_pytorch.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_spm.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/data/resource-cache/com.android.systemui-neutral-hCV2.frro}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/data/resource-cache/com.android.systemui-accent-E0ND.frro}
+--------- beginning of main
+04-29 13:21:17.150 13565 13565 E stagram.android: Invalid ID 0x00000008.
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /system/framework/framework-res.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/GmsConfigOverlayASI_Features/GmsConfigOverlayASI_Features.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/GmsConfigOverlayCommonEx/GmsConfigOverlayCommonEx.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/GmsConfigOverlayComms/GmsConfigOverlayComms.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/GmsConfigOverlayGSA/GmsConfigOverlayGSA.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/GmsConfigOverlayNoSafetyCenter/GmsConfigOverlayNoSafetyCenter.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/CaptivePortalLoginFrameworkOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/GoogleExtServicesConfigOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/GooglePermissionControllerFrameworkOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/ModuleMetadataGoogleOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/framework-res__auto_generated_rro_product.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/OplusGmsConfigOverlayCommon/OplusGmsConfigOverlayCommon.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/vendor/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/system_ext/overlay/framework_res_overlay_Network.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/odm/overlay/android_framework_res_overlay.display.odm.21851.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/android_framework_res_overlay.display.product.21851.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/aon_framework_res_overlay.display.product.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/android_framework_res_rro_export_oneplus.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/system_ext/overlay/ConnectivityBaseOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/system_ext/overlay/OplusFrameworkBluetoothResource.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /system/app/mediatek-res/mediatek-res.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /system_ext/framework/oplus-framework-res.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/oplus_framework_res_rro_oneplus.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/base.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforbodytracking.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforexpressionfitting.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforfacewave.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforhairsegmentation.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforhandtracking.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforpersonsegmentation.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforunifiedtargettracking.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_config.xxhdpi.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_executorch.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_heliumcore.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_heliumiab.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_heliumiabexp.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_i18n_en_GB.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_pytorch.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_spm.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/data/resource-cache/com.android.systemui-neutral-hCV2.frro}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/data/resource-cache/com.android.systemui-accent-E0ND.frro}
+04-29 13:21:17.150 13565 13565 E stagram.android: Invalid ID 0x00000008.
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /system/framework/framework-res.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/GmsConfigOverlayASI_Features/GmsConfigOverlayASI_Features.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/GmsConfigOverlayCommonEx/GmsConfigOverlayCommonEx.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/GmsConfigOverlayComms/GmsConfigOverlayComms.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/GmsConfigOverlayGSA/GmsConfigOverlayGSA.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/GmsConfigOverlayNoSafetyCenter/GmsConfigOverlayNoSafetyCenter.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/CaptivePortalLoginFrameworkOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/GoogleExtServicesConfigOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/GooglePermissionControllerFrameworkOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/ModuleMetadataGoogleOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/framework-res__auto_generated_rro_product.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/my_bigball/overlay/OplusGmsConfigOverlayCommon/OplusGmsConfigOverlayCommon.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/vendor/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/system_ext/overlay/framework_res_overlay_Network.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/odm/overlay/android_framework_res_overlay.display.odm.21851.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/android_framework_res_overlay.display.product.21851.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/aon_framework_res_overlay.display.product.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/android_framework_res_rro_export_oneplus.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/system_ext/overlay/ConnectivityBaseOverlay.apk}
+04-29 13:21:17.150 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/system_ext/overlay/OplusFrameworkBluetoothResource.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /system/app/mediatek-res/mediatek-res.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /system_ext/framework/oplus-framework-res.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/product/overlay/oplus_framework_res_rro_oneplus.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/base.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforbodytracking.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforexpressionfitting.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforfacewave.apk}
+04-29 13:21:17.151   904   993 I libPowerHal: [perfLockRel] hdl:35105, idx:0
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforhairsegmentation.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforhandtracking.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforpersonsegmentation.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_arservicesforunifiedtargettracking.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_config.xxhdpi.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_executorch.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_heliumcore.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_heliumiab.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_heliumiabexp.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_i18n_en_GB.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_pytorch.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=<empty> and /data/app/~~lKRssjSqntxre-uwUMysng==/com.instagram.android-9YTX0mWymf6kEPKmI2nECA==/split_spm.apk}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/data/resource-cache/com.android.systemui-neutral-hCV2.frro}
+04-29 13:21:17.151 13565 13565 E ResourcesImplExt: the AssetManager's apkAsset: ApkAssets{path=/data/resource-cache/com.android.systemui-accent-E0ND.frro}
+04-29 13:21:17.151   904   993 I libPowerHal: system_server: hard user limit set cpu freq: -1 -1 -1 -1
+04-29 13:21:17.151   904   993 I libPowerHal: [PD] system_server update cmd:2004100 param:0
+04-29 13:21:17.153  1628  2369 I mtkpower_client: ret_hdl:35107
+04-29 13:21:17.153   904   993 I libPowerHal: system_server: hard user limit set cpu freq: -1 1903000 -1 1900000
+04-29 13:21:17.154 13565 28477 D CCodecBufferChannel: [c2.android.aac.decoder#926] DEBUG: elapsed: mInputMetEos 2, hasPendingOutputsInClient 0, n=1 [in=0 pipeline=0 out=2]
+04-29 13:21:17.154 13565 28477 D PipelineWatcher: [0xb400007841f6ae80] elapsed: mFramesInPipeline 1, n 2
+04-29 13:21:17.159 13565 13565 W soft_error.cpp: [pando::graphql::PandoGraphQLRequestHybrid::assertValid] : Using a PandoGraphQLRequest after it has been consumed. Query name is LikeMutation
+04-29 13:21:17.216 13565 16190 E IdleQueuePayloadBasedServiceLayer: Request empty, but still some servings left: 775273
+04-29 13:21:17.277  1628  2053 D PowerManagerService: userActivityNoUpdateLocked: groupId=0, eventTime=17264806, event=2, flags=0x0, uid=1000
+04-29 13:21:17.278   904   993 I libPowerHal: [perfLockRel] hdl:35106, idx:1
+04-29 13:21:17.278   904   993 I libPowerHal: [PD] MTKPOWER_HINT_APP_TOUCH update cmd:3408600 param:0
+04-29 13:21:17.287 13565 16190 E IdleQueuePayloadBasedServiceLayer: Request empty, but still some servings left: -771177
+04-29 13:21:17.369  2530 17431 D NetworkEvent: OplusNetworkEventCbProxy invoke.....onDnsEvent argslen:8
+04-29 13:21:17.379 13565 27998 I stagram.android: Background young concurrent copying GC freed 11MB AllocSpace bytes, 37(1012KB) LOS objects, 6% free, 191MB/204MB, paused 343us,144us total 111.749ms
+04-29 13:21:17.448 11928 12004 W HidlServiceHelper: Failed to read virtual TLC buffer usage returns is NULLnull
+04-29 13:21:17.533 11790 11846 D ScreenStatusProducer: Current queue status: isIdle = true, isPolling = true
+04-29 13:21:17.622   914   914 D vendor.oplus.hardware.charger@1.0-service: getChargerControl:
+04-29 13:21:18.242  1628  2090 D OplusNPMS: queryBytesFromCache -1
+04-29 13:21:18.256  1628  2090 D OplusNPMS: addTrafficQueryToCache 0
+04-29 13:21:18.257  1628  2090 D OplusNPMS: queryBytesFromCache -1
+04-29 13:21:18.261  1628  2090 D OplusNPMS: addTrafficQueryToCache 92363782778
+04-29 13:21:18.265  1628  2090 D OplusNPMS: queryBytesFromCache -1
+04-29 13:21:18.266  1628  2090 D OplusNPMS: addTrafficQueryToCache 0
+04-29 13:21:18.267  1628  2090 D OplusNPMS: queryBytesFromCache -1
+04-29 13:21:18.267  1628  2090 D OplusNPMS: addTrafficQueryToCache 0
+04-29 13:21:18.267  1628  2090 V OplusNPMS: getWarningNotification numWarningNotificaion10
+04-29 13:21:18.267  1628  2090 V OplusNPMS: getWarningNotification numWarningNotificaion10
+04-29 13:21:18.267  1628  2090 V OplusNPMS: getLimitNotificationState subID=2
+04-29 13:21:18.268  1628  2090 V OplusNPMS: getLimitNotificationState mSubidToIccId != null
+04-29 13:21:18.279  1628  1790 D SensorService: onUidStateChanged uid = 10272, state = UID_STATE_IDLE
+04-29 13:21:18.378 13565 28516 D CCodecBuffers: [c2.android.aac.decoder#926:1D-Input.Impl[N]] codec released a buffer owned by client (index 0)
+04-29 13:21:18.427  1628  2000 E OplusThermalService: Could not open '/sys/class/thermal/thermal_zone86/temp'
+04-29 13:21:18.442  1628  2000 E OplusThermalService: Could not open '/sys/class/thermal/thermal_zone86/temp'
+04-29 13:21:18.470  4555  4555 E VendorNfcService: changeNfcState: WIRELESS_CHARGING is disable; mIsWirelessCharging: false; mIsReverseChargingSwitchOpen: false
+04-29 13:21:18.482   914   914 D vendor.oplus.hardware.charger@1.0-service: getChargerControl:
+04-29 13:21:18.559  1628  2000 E OplusThermalService: Could not open '/sys/class/thermal/thermal_zone86/temp'
+04-29 13:21:18.559  1628  1815 D OplusThermalStats: REPORT_UPDATE_CPU  ->  phoneTemp:430  preHeatThreshold:400
+04-29 13:21:18.585 13565 21162 D BufferPoolAccessor2.0: bufferpool2 0xb40000786606e628 : 4(32768 size) total buffers - 4(32768 size) used buffers - 1/6 (recycle/alloc) - 5/466 (fetch/transfer)
+04-29 13:21:18.667  1628  1800 D ProcessCpuTrackerExtImpl: mContext is already set, return now! 
+04-29 13:21:18.979  1410 21163 D BufferPoolAccessor2.0: bufferpool2 0xb400007352440e28 : 6(24576 size) total buffers - 1(4096 size) used buffers - 473/479 (recycle/alloc) - 7/478 (fetch/transfer)
+04-29 13:21:19.001  1628  2497 I OplusHansManager : uid=10321, pkg=com.ril.ajio can transition from M to F
+04-29 13:21:19.001  1628  2497 I OplusHansManager : uid=10321, pkg=com.ril.ajio F enter(), M stay=10
+04-29 13:21:19.010  1628  2497 I OplusHansManager : freeze uid: 10321 com.ril.ajio pids: [13791, 14006] IsolatedUid: [99039] scene: LcdOn
+04-29 13:21:19.013  6554  6554 D IHansComunication: HansComunication::addUid-- 10321, persistent--0
+04-29 13:21:19.013  6554  6554 D IHansComunication: HANS sendMessageToKernel: threadId = 487648640176, netLinkSetup = 1, type = PKG, targetUid = 10321, pkgCmd = ADD_ONE_UID
+04-29 13:21:19.122  6554  6555 E IHansComunication: HANS printMessageBody: RCV message: type = 0,port = 86870,caller_pid = 1219,caller_uid = 1047,target_pid = 13791,target_uid = 10321,pkg_cmd = -1,rpc = android.hardware.ICameraServiceListener/5
+04-29 13:21:19.136  1628  2499 I OplusHansManager : unfreeze uid: 10321 com.ril.ajio pids: [13791, 14006] reason: AsyncBinder scene: LcdOn
+04-29 13:21:19.140  1628  2497 I OplusHansManager : uid=10321, pkg=com.ril.ajio, transition from Frozen to Middle, reason=AsyncBinder
+04-29 13:21:19.141  1628  2497 I OplusHansManager : uid=10321, pkg=com.ril.ajio F exit(), F stay=0, reason=AsyncBinder
+04-29 13:21:19.235  2330  2330 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+04-29 13:21:19.236  2330  2330 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+04-29 13:21:19.695  2330  2330 D OplusPrivacyDotViewController: scheduleUpdate: 
+04-29 13:21:19.696  2330  3112 D OplusPrivacyDotViewController: processNextViewState: 
+04-29 13:21:19.696  2330  3112 D OplusPrivacyDotViewController: resolveState ViewState(systemPrivacyEventIsActive=false, shadeExpanded=false, qsExpanded=false, rtl=false, rotation=0, height=12, x=59, y=66, cornerIndex=1, designatedCorner=android.widget.FrameLayout{fdd993d G.E...... ......ID 0,0-12,12 #7f0b0456 app:id/icons_container}, contentDescription=null, chipAnimationStart=false, preDraw=false) shouldShowDot false
+04-29 13:21:19.696  2330  3112 D OplusPrivacyDotViewController: updatePosition:59:66
+04-29 13:21:19.697  2330  3112 D OplusPrivacyDotViewController: updatePosition:59:66
+04-29 13:21:19.702  1628  4532 V WindowManager: Relayout Window{b3e0489 u0 OplusPrivacyIconTopLeft}: viewVisibility=8, oldvis=8, req=12x12
+04-29 13:21:19.726  1628  4532 V WindowManager: Relayout Window{ca16881 u0 OplusPrivacyIconTopRight}: viewVisibility=8, oldvis=8, req=12x12
+04-29 13:21:19.949  1012  1034 D ccci_mdinit: (1):monitor_time_update_thread round:798 ########
+04-29 13:21:20.014  6554  6554 D IHansComunication: HANS sendMessageToKernel: threadId = 487648640176, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10321, pkgCmd = PKG_CMD_MAX
+04-29 13:21:20.265  2530 17431 D NetworkEvent: OplusNetworkEventCbProxy invoke.....onDnsEvent argslen:8
+04-29 13:21:20.415 28051 28084 W com.whatsapp: Suspending all threads took: 7.899ms
+04-29 13:21:20.423 28051 28084 I com.whatsapp: Background young concurrent copying GC freed 2837KB AllocSpace bytes, 93(1924KB) LOS objects, 5% free, 82MB/86MB, paused 421us,8.508ms total 75.498ms
+04-29 13:21:20.529 13565 28477 D CCodecBufferChannel: [c2.android.aac.decoder#926] DEBUG: elapsed: mInputMetEos 2, hasPendingOutputsInClient 0, n=1 [in=0 pipeline=0 out=2]
+04-29 13:21:20.529 13565 28477 D PipelineWatcher: [0xb400007841f6ae80] elapsed: mFramesInPipeline 1, n 2
+04-29 13:21:20.597  2515  2515 D OplusTelephonyController: onSignalStrengthChanged: SignalStrength=SignalStrength:{mCdma=CellSignalStrengthCdma: cdmaDbm=2147483647 cdmaEcio=2147483647 evdoDbm=2147483647 evdoEcio=2147483647 evdoSnr=2147483647 level=0,mGsm=CellSignalStrengthGsm: rssi=2147483647 ber=2147483647 mTa=2147483647 mLevel=0,mWcdma=CellSignalStrengthWcdma: ss=2147483647 ber=2147483647 rscp=2147483647 ecno=2147483647 level=0,mTdscdma=CellSignalStrengthTdscdma: rssi=2147483647 ber=2147483647 rscp=2147483647 level=0,mLte=CellSignalStrengthLte: rssi=-87 rsrp=-96 rsrq=-9 rssnr=17 cqiTableIndex=2147483647 cqi=0 ta=0 level=4 parametersUseForLevel=0,mNr=CellSignalStrengthNr:{ csiRsrp = 2147483647 csiRsrq = 2147483647 csiCqiTableIndex = 2147483647 csiCqiReport = [] ssRsrp = 2147483647 ssRsrq = 2147483647 ssSinr = 2147483647 level = 0 parametersUseForLevel = 0 },primary=CellSignalStrengthLte}, phoneId=0, mMtkLevel=0, mMtkRsrpOnly=false, mMtkLteRsrpThreshold=null, mMtkLteRssnrThreshold=null
+04-29 13:21:21.277  1005  1205 D VRR [OTI]: handleIdle from 0 to 1
+04-29 13:21:21.277  1005  1205 D VRR [OTI-HW]: isStateReady 0
+04-29 13:21:21.277  1005  1205 D VRR [OTI-HW]: rate range: min {id=0, hwcId=0, resolution=1080x2400, refreshRate=60.00 Hz, dpi=409.43x409.13, group=0} cur {id=0, hwcId=0, resolution=1080x2400, refreshRate=60.00 Hz, dpi=409.43x409.13, group=0} max {id=0, hwcId=0, resolution=1080x2400, refreshRate=60.00 Hz, dpi=409.43x409.13, group=0}
+04-29 13:21:21.278  1005  1205 D VRR [OTI-HW]: keep rate.
+04-29 13:21:21.333 13565 28516 D CCodecBuffers: [c2.android.aac.decoder#926:1D-Input.Impl[N]] codec released a buffer owned by client (index 3)
+04-29 13:21:22.152 13565 14750 E IdleQueuePayloadBasedServiceLayer: Request empty, but still some servings left: 211383
+04-29 13:21:22.189 13565 14750 E IdleQueuePayloadBasedServiceLayer: Request empty, but still some servings left: -199095
+04-29 13:21:22.279  1628  2369 I mtkpower_client: perf_lock_rel, hdl:35107, tid:2369
+04-29 13:21:22.280  1628  2369 I mtkpower_client: perf_lock_acq, hdl:35107, dur:0, num:10, tid:2369
+04-29 13:21:22.281   904   993 I libPowerHal: [perfLockRel] hdl:35107, idx:0
+04-29 13:21:22.282   904   993 I libPowerHal: system_server: hard user limit set cpu freq: -1 -1 -1 -1
+04-29 13:21:22.282   904   993 I libPowerHal: [PD] system_server update cmd:2004100 param:0
+04-29 13:21:22.285  1628  2369 I mtkpower_client: ret_hdl:35108
+04-29 13:21:22.285   904   993 I libPowerHal: [setGPUFreq] system_server user set gpu freq min:-1, max:6
+04-29 13:21:22.285   904   993 I libPowerHal: system_server: set gpu opp level max: 6
+04-29 13:21:22.286   904   993 I libPowerHal: [setGPUFreq] Soft min/max = (33, 6); Hard min/max = (33, 0)
+04-29 13:21:22.286   904   993 I libPowerHal: [setGPUFreq] final min/max = (33, 6)
+04-29 13:21:22.286   904   993 I libPowerHal: system_server: set gpu opp level: 33
+04-29 13:21:22.286   904   993 I libPowerHal: system_server: set gpu opp level max: 6
+04-29 13:21:22.286   904   993 I libPowerHal: system_server: hard user limit set cpu freq: -1 1903000 -1 1900000
+04-29 13:21:22.449 11928 12002 W HidlServiceHelper: Failed to read virtual TLC buffer usage returns is NULLnull
+04-29 13:21:22.625   914   914 D vendor.oplus.hardware.charger@1.0-service: getChargerControl:
+04-29 13:21:22.899  2530 17431 D NetworkEvent: OplusNetworkEventCbProxy invoke.....onDnsEvent argslen:8
+04-29 13:21:23.183  1005  1005 I OplusPerfCount: The num of client composition of Primary display in last 60002 ms is: 11
+04-29 13:21:23.183  1005  1005 I OplusPerfCount: The num of blur fliter in last 60002 ms is: 249
+04-29 13:21:23.184  1005  1005 I Quality : SFJankCountInfo: 3392;0;0-0-0-0-0-0-0-0-0-0;1-0-0-0-0-0-0-0-0-0;2-0-0-0-0-0-0-0-0-0;3-0-0-0-0-0-0-0-0-0;4-0-0-0-0-0-0-0-0-0;5-0-0-0-0-0-0-0-0-0;6-0-0-0-0-0-0-0-0-0;7-0-0-0-0-0-0-0-0-0;8-0-0-0-0-0-0-0-0-0;9-0-0-0-0-0-0-0-0-0;
+04-29 13:21:23.184  1005  1005 I OplusPerfCount: The layer number in last 60002ms is: 5 layer, 3376 time, 6 layer, 15 time, 
+04-29 13:21:23.231  2330  2330 W View    : requestLayout() improperly called by android.widget.ProgressBar{77e98b2 V.ED..... ......ID 0,0-72,36 #7f0b0917 app:id/stat_battery_view} during layout: running second layout pass
+04-29 13:21:23.255  2330  2330 W View    : requestLayout() improperly called by android.widget.ProgressBar{e52795 V.ED..... ......ID 0,0-72,36 #7f0b0917 app:id/stat_battery_view} during layout: running second layout pass
+04-29 13:21:23.543  1628  2000 E OplusThermalService: Could not open '/sys/class/thermal/thermal_zone86/temp'
+04-29 13:21:23.558  1628  2000 E OplusThermalService: Could not open '/sys/class/thermal/thermal_zone86/temp'
+04-29 13:21:23.570  4555  4555 E VendorNfcService: changeNfcState: WIRELESS_CHARGING is disable; mIsWirelessCharging: false; mIsReverseChargingSwitchOpen: false
+04-29 13:21:23.574   914   914 D vendor.oplus.hardware.charger@1.0-service: getChargerControl:
+04-29 13:21:23.775  1628  3335 I OplusCpuLoadTrack: [total] totaltime or idletime is zero or negtive value
+04-29 13:21:23.831 13565 21162 D BufferPoolAccessor2.0: bufferpool2 0xb40000786606e628 : 4(32768 size) total buffers - 4(32768 size) used buffers - 1/6 (recycle/alloc) - 5/692 (fetch/transfer)
+04-29 13:21:23.895 13565 28477 D CCodecBufferChannel: [c2.android.aac.decoder#926] DEBUG: elapsed: mInputMetEos 2, hasPendingOutputsInClient 0, n=1 [in=0 pipeline=0 out=2]
+04-29 13:21:23.895 13565 28477 D PipelineWatcher: [0xb400007841f6ae80] elapsed: mFramesInPipeline 1, n 2
+04-29 13:21:24.278  3801 15036 I FusedLocation: (REDACTED) location delivery to %s blocked - too close
+04-29 13:21:24.281  1628  4538 D LocationManagerService: incoming location from: fused
+04-29 13:21:24.282  1628  4538 D LocationManagerService: incoming location from: fused
+04-29 13:21:24.287  1628  1628 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10040; state: DISABLED
+04-29 13:21:24.287  1628  1628 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10040; state: DISABLED
+04-29 13:21:24.287  1628  1628 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10040; state: DISABLED
+04-29 13:21:24.287  1628  1628 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10040; state: ENABLED
+04-29 13:21:24.289  1628  1805 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10040; state: ENABLED
+04-29 13:21:24.289  3801 15036 I FusedLocation: (REDACTED) location delivery to %s blocked - too close
+04-29 13:21:24.297  3801 15036 I FusedLocation: (REDACTED) location delivery to %s blocked - too fast
+04-29 13:21:24.312  1315  1315 I thermal_repeater: [recvMdThermalInfo] ret=24, strLen=127,  3, 48, -50, 0, 32767, 4
+04-29 13:21:24.329   856   856 D Zygote  : Forked child process 21207
+04-29 13:21:24.337  1628  1805 W ActivityManager: Slow operation: 51ms so far, now at startProcess: returned from zygote!
+04-29 13:21:24.339  1628  1805 W ActivityManager: Slow operation: 52ms so far, now at startProcess: done updating battery stats
+04-29 13:21:24.339  1628  1805 W ActivityManager: Slow operation: 53ms so far, now at startProcess: building log message
+04-29 13:21:24.339  1628  1805 I ActivityManager: Start proc 21207:com.linkedin.android/u0a40 for service {com.linkedin.android/androidx.work.impl.background.systemjob.SystemJobService}
+04-29 13:21:24.339  1628  1805 W ActivityManager: Slow operation: 53ms so far, now at startProcess: starting to update pids map
+04-29 13:21:24.339  1628  1805 W ActivityManager: Slow operation: 53ms so far, now at startProcess: done updating pids map
+04-29 13:21:24.339  1628  1805 D OplusAppStartupManager: Now Begin Monitor App StartInfo's Time == 19585492
+04-29 13:21:24.340  1628  1805 D OplusUIFirst_FB: com.linkedin.android proc start: 10040 21207 false com.linkedin.android
+04-29 13:21:24.340  1628  1805 D OplusUIFirst_FB: com.linkedin.android start process: []
+04-29 13:21:24.340  1628  1805 D OplusUIFirst_FB: List of ThreadOp: size=0 []
+04-29 13:21:24.347  1410 21163 D BufferPoolAccessor2.0: bufferpool2 0xb400007352440e28 : 6(24576 size) total buffers - 1(4096 size) used buffers - 705/711 (recycle/alloc) - 8/710 (fetch/transfer)
+04-29 13:21:24.353 21207 21207 E inkedin.android: Unknown bits set in runtime_flags: 0x40000000
+04-29 13:21:24.353 21207 21207 I inkedin.android: Using CollectorTypeCC GC.
+04-29 13:21:24.358  3801  3801 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+04-29 13:21:24.361 30528 13582 I AudioManager: In isBluetoothScoOn(), calling application: com.snapchat.android
+04-29 13:21:24.361  3334  3354 D OplusAtlasService: checkIsInDaemonlistByUid module:judge-sco-actualy uid:10247
+04-29 13:21:24.365 21207 21207 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+04-29 13:21:24.378 21207 21207 I OneTrace: Mark active for pid=21207? true
+04-29 13:21:24.378 21207 21207 D cutils-dev: otrace_set_tracing_enabled? true
+04-29 13:21:24.380 21207 21222 E inkedin.android: Could not write anonymous vdex /system/framework/oat/arm64/mediatek-framework.vdex: Could not open /system/framework/oat/arm64/mediatek-framework.vdex for writing
+04-29 13:21:24.386  1628  2689 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10040; state: DISABLED
+04-29 13:21:24.387  1628  2689 D RGBNormalizeServer: OplusRGBNormalize feature enabled ? false
+04-29 13:21:24.388 21207 21221 D cutils-dev: properties changed in otrace_seq_number_changed!
+04-29 13:21:24.395 21207 21207 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10040; state: ENABLED
+04-29 13:21:24.396 21207 21207 I oplus.android.OplusFrameworkFactoryImpl: get feature:IOplusAutoResolutionFeature
+04-29 13:21:24.396 21207 21207 I oplus.android.OplusFrameworkFactoryImpl: getOplusAutoResolutionFeature
+04-29 13:21:24.440  3801 21077 I TFLite-in-PlayServices: Created interpreter.
+04-29 13:21:24.461  3801 21077 I TFLite-in-PlayServices: Created interpreter.
+04-29 13:21:24.475  3801 21077 I SemanticLocation: (REDACTED) [Inferrer] %s%s
+04-29 13:21:24.482 21207 21207 I OplusFeatureCache: Milliseconds spent on init(): 86
+04-29 13:21:24.485 21207 21207 D CompactWindowAppManager: initCompactApplicationInfo 
+04-29 13:21:24.511 21207 21207 W libc    : Access denied finding property "ro.odm.prev.product.name"
+04-29 13:21:24.514 21207 21207 D LoadedApk: mApplicationInfo overrideDisplayId:null
+04-29 13:21:24.523 21207 21207 D nativeloader: Configuring clns-4 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/lib/arm64:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/base.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.en.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.xxhdpi.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_verificationlivenesscheck.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_verificationlivenesscheck.config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/c
+04-29 13:21:24.523 21207 21207 D nativeloader: Extending system_exposed_libraries: libapuwareapusys.mtk.so:libapuwareapusys_v2.mtk.so:libapuwarexrp.mtk.so:libapuwarexrp_v2.mtk.so:libapuwareutils.mtk.so:libapuwareutils_v2.mtk.so:libapuwarehmp.mtk.so:libmcv_runtime_usdk.mtk.so:libneuron_graph_delegate.mtk.so:libneuronusdk_adapter.mtk.so:libtflite_mtk.mtk.so:libarmnn_ndk.mtk.so:libcmdl_ndk.mtk.so:libnir_neon_driver_ndk.mtk.so:libmvpu_runtime.mtk.so:libmvpu_runtime_pub.mtk.so:libmvpu_engine_pub.mtk.so:libmvpu_pattern_pub.mtk.so:libmvpuop_mtk_cv.mtk.so:libmvpuop_mtk_nn.mtk.so:libteeservice_client.trustonic.so:libSloganJni.oplus.so:libsuperNight.oplus.so
+04-29 13:21:24.525 21207 21207 D nativeloader: Configuring clns-5 for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/lib/arm64:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/base.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.en.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.xxhdpi.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_verificationlivenesscheck.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_verificationlivenesscheck.config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_
+04-29 13:21:24.525 21207 21207 D nativeloader: Extending system_exposed_libraries: libapuwareapusys.mtk.so:libapuwareapusys_v2.mtk.so:libapuwarexrp.mtk.so:libapuwarexrp_v2.mtk.so:libapuwareutils.mtk.so:libapuwareutils_v2.mtk.so:libapuwarehmp.mtk.so:libmcv_runtime_usdk.mtk.so:libneuron_graph_delegate.mtk.so:libneuronusdk_adapter.mtk.so:libtflite_mtk.mtk.so:libarmnn_ndk.mtk.so:libcmdl_ndk.mtk.so:libnir_neon_driver_ndk.mtk.so:libmvpu_runtime.mtk.so:libmvpu_runtime_pub.mtk.so:libmvpu_engine_pub.mtk.so:libmvpu_pattern_pub.mtk.so:libmvpuop_mtk_cv.mtk.so:libmvpuop_mtk_nn.mtk.so:libteeservice_client.trustonic.so:libSloganJni.oplus.so:libsuperNight.oplus.so
+04-29 13:21:24.527 21207 21207 D nativeloader: Configuring clns-6 for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/lib/arm64:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/base.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.en.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.xxhdpi.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_verificationlivenesscheck.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_verificationlivenesscheck.config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~gtdNE-XudfpWqkK8v_8Vx
+04-29 13:21:24.527 21207 21207 D nativeloader: Extending system_exposed_libraries: libapuwareapusys.mtk.so:libapuwareapusys_v2.mtk.so:libapuwarexrp.mtk.so:libapuwarexrp_v2.mtk.so:libapuwareutils.mtk.so:libapuwareutils_v2.mtk.so:libapuwarehmp.mtk.so:libmcv_runtime_usdk.mtk.so:libneuron_graph_delegate.mtk.so:libneuronusdk_adapter.mtk.so:libtflite_mtk.mtk.so:libarmnn_ndk.mtk.so:libcmdl_ndk.mtk.so:libnir_neon_driver_ndk.mtk.so:libmvpu_runtime.mtk.so:libmvpu_runtime_pub.mtk.so:libmvpu_engine_pub.mtk.so:libmvpu_pattern_pub.mtk.so:libmvpuop_mtk_cv.mtk.so:libmvpuop_mtk_nn.mtk.so:libteeservice_client.trustonic.so:libSloganJni.oplus.so:libsuperNight.oplus.so
+04-29 13:21:24.585  1628  1628 D NotificationService--OplusNotificationManagerServiceExtImpl: isForwardToAssistants: true, case : Is local notification
+04-29 13:21:24.585  1628  1628 D NotificationService: This application enqueue notifications is need postDelayed mcsAssistantDelayTime: 200
+04-29 13:21:24.599 21207 21207 W inkedin.android: Failed to find entry 'classes.dex': Entry not found
+04-29 13:21:24.603 21207 21207 W inkedin.android: Failed to find entry 'classes.dex': Entry not found
+04-29 13:21:24.611 21207 21207 W inkedin.android: Failed to find entry 'classes.dex': Entry not found
+04-29 13:21:24.619 21207 21207 W inkedin.android: Failed to find entry 'classes.dex': Entry not found
+04-29 13:21:24.620 21207 21207 W inkedin.android: Failed to find entry 'classes.dex': Entry not found
+04-29 13:21:24.621 21207 21207 D nativeloader: Configuring clns-7 for other apk /data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/base.apk:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.arm64_v8a.apk:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.en.apk:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_config.xxhdpi.apk:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_verificationlivenesscheck.apk:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_verificationlivenesscheck.config.arm64_v8a.apk:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/split_verificationlivenesscheck.config.en.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/lib/arm64:/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linked
+04-29 13:21:24.643  3801 21077 I TFLite-in-PlayServices: Created interpreter.
+04-29 13:21:24.650  3801 21077 I TFLite-in-PlayServices: Created interpreter.
+04-29 13:21:24.653 21207 21207 D nativeloader: Load libframework-connectivity-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity.jar: ok
+04-29 13:21:24.656 21207 21207 V GraphicsEnvironment: ANGLE Developer option for 'com.linkedin.android' set to: 'default'
+04-29 13:21:24.656 21207 21207 V GraphicsEnvironment: ANGLE GameManagerService for com.linkedin.android: false
+04-29 13:21:24.657 21207 21207 V GraphicsEnvironment: App is not on the allowlist for updatable production driver.
+04-29 13:21:24.657  3801 21077 I SemanticLocation: (REDACTED) [Inferrer] %s%s
+04-29 13:21:24.663 21207 21207 I LoadedApk: No resource references to update in package com.linkedin.android.verificationlivenesscheck
+04-29 13:21:24.664 21207 21207 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+04-29 13:21:24.666 21207 21207 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+04-29 13:21:24.731  1628  4521 D CompatibilityChangeReporter: Compat change id reported: 161145287; UID 10040; state: DISABLED
+04-29 13:21:24.757 21207 21207 I OutputOptions: [main] Custom granular phase persistent_lixes-SharedPreferences completed. Interval(startNanos=1777449084744000000ns, durationNanos=6000000ns)
+04-29 13:21:24.762 21207 21207 I OutputOptions: [main] Custom granular phase persistent_guest_lixes-SharedPreferences completed. Interval(startNanos=1777449084761000000ns, durationNanos=1000000ns)
+04-29 13:21:24.765 21207 21228 I LixCacheFactory: [FlagshipScheduledExecutor-1] Pre-warming authenticated lix disk cache
+04-29 13:21:24.767 21207 21207 I OutputOptions: [main] Custom granular phase new_crash_loop_detector_shared_prefs-SharedPreferences completed. Interval(startNanos=1777449084766000000ns, durationNanos=1000000ns)
+04-29 13:21:24.773 21207 21228 D nativeloader: Load /data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/lib/arm64/libLMDBAndroid.so using class loader ns clns-7 (caller=/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/base.apk!classes4.dex): ok
+04-29 13:21:24.780  3801 21077 I TFLite-in-PlayServices: Created interpreter.
+04-29 13:21:24.784 21207 21207 I EKGCrashLoopDetector: [main] Last crash time: 0
+04-29 13:21:24.785 21207 21207 D EKGCrashLoopDetector: [main] Didn't crash at startup last launch
+04-29 13:21:24.788  3801 21077 I TFLite-in-PlayServices: Created interpreter.
+04-29 13:21:24.789  1628  1628 D NotificationService: vibrateLinearmotorIfNeed, content://settings/system/notification_sound
+04-29 13:21:24.789 21207 21228 I LixCacheFactory: [FlagshipScheduledExecutor-1] Pre-warm    of authenticated lix disk cache completed
+04-29 13:21:24.790 21207 21228 I LixCacheFactory: [FlagshipScheduledExecutor-1] Pre-warming guest lix disk cache
+04-29 13:21:24.791  1628  1628 I OplusStatusBarManagerServiceEnhance:  getTopIsFullscreen mTopIsFullscreen: false
+04-29 13:21:24.793  3801 21077 I SemanticLocation: (REDACTED) [Inferrer] %s%s
+04-29 13:21:24.794 21207 21228 I LixCacheFactory: [FlagshipScheduledExecutor-1] Pre-warm    of guest lix disk cache completed
+04-29 13:21:24.795  1628  1628 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+04-29 13:21:24.804 21207 21207 D VoyagerHttpCookieManage: [main] PERSIST_COOKIES_USE_APPLY lix treatment: enabled
+04-29 13:21:24.812 21207 21236 D ExceptionHandler: [EKG-BackgroundExecutor] Uploading pending java crashes
+04-29 13:21:24.812 21207 21236 D ExceptionHandler: [EKG-BackgroundExecutor] Number of crash files to process: 0
+04-29 13:21:24.813 21207 21207 D nativeloader: Load /data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/lib/arm64/libanrDetector.so using class loader ns clns-7 (caller=/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/base.apk!classes5.dex): ok
+04-29 13:21:24.812  2330  2330 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.whatsapp|5|null|10242
+04-29 13:21:24.813  2330  2330 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.whatsapp|5|null|10242
+04-29 13:21:24.817 21207 21207 D nativeloader: Load /data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/lib/arm64/libndkCrashReporter.so using class loader ns clns-7 (caller=/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/base.apk!classes5.dex): ok
+04-29 13:21:24.817 21207 21207 D EKGNDKCrashReporter: [main] miniDumpFilePath: /data/user/0/com.linkedin.android/files/ekg_ndk_crashes_v1/2.273.111/9df8e828-a98e-4ab5-cb77e7b0-6ef33478.dmp
+04-29 13:21:24.818 21207 21207 D EKGNDKCrashReporter: [main] metadataFilePath: /data/user/0/com.linkedin.android/files/ekg_ndk_crashes_v1/2.273.111/9df8e828-a98e-4ab5-cb77e7b0-6ef33478.metadata
+04-29 13:21:24.817  2330  2655 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/com.whatsapp
+04-29 13:21:24.818 21207 21207 D CrashReporter: [main] logBreadcrumb: app_launch
+04-29 13:21:24.818 21207 21236 D ExceptionHandler: [EKG-BackgroundExecutor] Uploading native crashes
+04-29 13:21:24.819 21207 21236 D ExceptionHandler: [EKG-BackgroundExecutor] Number of crash files to process: 0
+04-29 13:21:24.835 21207 21207 I FlagshipApplication: [main] Granular phase APP_ATTACH with pillar PAI completed.
+04-29 13:21:24.835 21207 21207 I FlagshipApplication: [main] Granular phase APP_ATTACH completed. Interval(startNanos=1777449084720000000ns, durationNanos=115000000ns)
+04-29 13:21:24.836 21207 21207 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10040; state: ENABLED
+04-29 13:21:24.865 21207 21207 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+04-29 13:21:24.874 21207 21207 I FirebaseInitProvider: FirebaseApp initialization successful
+04-29 13:21:24.882 21207 21207 D nativeloader: Load libSchedAssistJni.so using system ns (caller=/system/framework/oplus-framework.jar): ok
+04-29 13:21:24.882 21207 21207 D ExtensionsLoader: createInstance(64bit) : createExtendedFactory
+04-29 13:21:24.883 21207 21207 D ExtensionsLoader: Opened libSchedAssistExtImpl.so
+04-29 13:21:24.883 21207 21207 E inkedin.android: ofbOpen failed with error=No such file or directory
+04-29 13:21:24.883 21207 21207 E inkedin.android: sysOpen failed with error=No such file or directory
+04-29 13:21:24.884 21207 21207 D OplusGraphicsEvent: OplusGraphicsEventListener create now!
+04-29 13:21:24.885 21207 21207 D OplusGraphicsEvent: addEventListener success!
+04-29 13:21:24.889 21207 21207 E FlagshipApplication: [main] FlagshipApplication#onCreate() called for process id 21207
+04-29 13:21:24.891  1628  2872 D ConnectivityService: requestNetwork for uid/pid:10040/21207 activeRequest: null callbackRequest: 3450 [NetworkRequest [ REQUEST id=3451, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP|BLK
+04-29 13:21:24.895  1628  2092 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=3451, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:24.895  1628  2092 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3451, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:24.896  1628  2092 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3451, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:24.896  1628  2092 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3451, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:24.898  1628  2127 D ConnectivityService: NetReassign [3451 : null ΓåÆ 102] [c 1] [a 1] [i 4]
+04-29 13:21:24.913 21207 21207 I FlagshipApplication: [main] Granular phase APP_DEPENDENCY_INJECTION completed. Interval(startNanos=1777449084892000000ns, durationNanos=21000000ns)
+04-29 13:21:24.917 21207 21207 I OutputOptions: [main] Custom granular phase linkedInPrefsName-SharedPreferences completed. Interval(startNanos=1777449084917000000ns, durationNanos=0ns)
+04-29 13:21:24.989 21207 21207 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+04-29 13:21:24.989 21207 21207 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+04-29 13:21:24.990 21207 21207 I TrackingModule$Fakeable: [main] Custom granular phase provideMetricsSensor completed. Interval(startNanos=1777449084986000000ns, durationNanos=4000000ns)
+04-29 13:21:24.990 21207 21254 D WM-ForceStopRunnable: The default process name was not specified.
+04-29 13:21:24.991 21207 21254 D WM-ForceStopRunnable: Performing cleanup operations.
+04-29 13:21:24.993 21207 21207 I TrackingModule$Fakeable: [main] Custom granular phase provideTracker completed. Interval(startNanos=1777449084990000000ns, durationNanos=3000000ns)
+04-29 13:21:24.997 21207 21207 I AuthModule$Fakeable: [main] Custom granular phase auth completed. Interval(startNanos=1777449084994000000ns, durationNanos=3000000ns)
+04-29 13:21:24.998 21207 21207 I LixCacheFactory: [main] Using pre-warmed cache for type 1
+04-29 13:21:24.998 21207 21207 I LixCacheManager: [main] Sync init Lix cache (pre-warmed), type=1, isPersistentCache=true
+04-29 13:21:25.000  1628  2689 D BiometricService: canAuthenticate: User=0, Caller=0, Authenticators=33023, opPackageName=com.linkedin.android
+04-29 13:21:25.001 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.001 21207 21228 D LixCacheManager: [FlagshipScheduledExecutor-1] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.003 21207 21255 I cr_CronetLibraryLoader: HTTP flags log line: Using live production flag values from Google
+04-29 13:21:25.004  1628  2689 D BiometricService/PreAuthInfo: Package: com.linkedin.android Sensor ID: 0 Modality: 2 Status: 1
+04-29 13:21:25.006  1628  2689 E OplusCustomizeRestrictionManagerService: isBiometricDisabled start
+04-29 13:21:25.008  1628  2689 E OplusCustomizeRestrictionManagerService: isBiometricDisabled start
+04-29 13:21:25.009 21207 21252 D nativeloader: Load /data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/lib/arm64/libcronet.127.0.6533.65.so using class loader ns clns-7 (caller=/data/app/~~gtdNE-XudfpWqkK8v_8VxA==/com.linkedin.android-EXA0edmUwq8TnN7SvY3-1g==/base.apk!classes6.dex): ok
+04-29 13:21:25.009  1628  2872 D ConnectivityService: requestNetwork for uid/pid:10040/21207 activeRequest: null callbackRequest: 3452 [NetworkRequest [ REQUEST id=3453, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP
+04-29 13:21:25.011  1628  2689 D Biometrics/Fingerprint21/OplusFingerprintManager: mRemote:com.android.server.biometrics.sensors.fingerprint.FingerprintService$FingerprintServiceWrapper@a12f2e2
+04-29 13:21:25.011  1628  2689 D BiometricService/PreAuthInfo: Package: com.linkedin.android Sensor ID: 4 Modality: 8 Status: 7
+04-29 13:21:25.011  1628  2689 D BiometricService/PreAuthInfo: getCanAuthenticateInternal Modality: 3 AuthenticatorStatus: 1
+04-29 13:21:25.011  1628  2689 D AuthService: canAuthenticate, userId: 0, callingUserId: 0, authenticators: 33023, result: 0
+04-29 13:21:25.013 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.013 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.013 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.014 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.014 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.014 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.014 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.014 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.014 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.014 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.014 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.014 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.014 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.014 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.015  1628  2689 D CompatibilityChangeReporter: Compat change id reported: 319212206; UID 10040; state: ENABLED
+04-29 13:21:25.016 21207 21207 I LixModule$Fakeable: [main] Custom granular phase authenticatedLixManager_registerWithLixManager completed. Interval(startNanos=1777449085001000000ns, durationNanos=15000000ns)
+04-29 13:21:25.017  1628  2092 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=3453, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.017  1628  2092 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3453, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.018  1628  2092 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3453, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.018  1628  2092 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3453, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.019 21207 21207 W DaggerInfraApplicationD: [main] Cannot set the application tracking stack multiple times. Skipping assignment.
+04-29 13:21:25.019 21207 21207 D GlobalSequence: [main] Global Sequence already initialized. Ignoring
+04-29 13:21:25.019 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.020 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.023  1628  2127 D ConnectivityService: NetReassign [3453 : null ΓåÆ 102] [c 1] [a 4] [i 7]
+04-29 13:21:25.024 21207 21252 I cr_CronetLibraryLoader: Cronet version: 127.0.6533.65, arch: aarch64
+04-29 13:21:25.027 21207 21269 D RUMClient: [MetricsWrapperSerializer-1] Supplying network quality metrics from perf.commons.network.NetworkMonitor
+04-29 13:21:25.028 21207 21254 D WM-SystemJobScheduler: Reconciling jobs
+04-29 13:21:25.028 21207 21264 I LMDBLRUCache: [LMDBCache-Writer (flagship-disk-cache-lmdb)] Entry init duration: 10ms
+04-29 13:21:25.029 21207 21207 I LixCacheFactory: [main] Using pre-warmed cache for type 0
+04-29 13:21:25.029 21207 21207 I LixCacheManager: [main] Sync init Lix cache (pre-warmed), type=0, isPersistentCache=true
+04-29 13:21:25.030 21207 21228 D LixCacheManager: [FlagshipScheduledExecutor-1] waitTillReady, type=0, isPersistentCache=true
+04-29 13:21:25.031 21207 21207 D LixManagerImpl: [main] Triggering sync for lix lixType 0
+04-29 13:21:25.031  1628  2127 D ConnectivityService: NetReassign [no changes] [c 1] [a 1] [i 5]
+04-29 13:21:25.032 21207 21207 D LixNetworkManager: [main] Batch Fetch Lix url:/lix/lixFrontendTreatmentsV2?action=batchGet
+04-29 13:21:25.033 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.034 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.034 21207 21207 D LixCacheManager: [main] waitTillReady, type=0, isPersistentCache=true
+04-29 13:21:25.034 21207 21207 D LixCacheManager: [main] waitTillReady, type=0, isPersistentCache=true
+04-29 13:21:25.035 21207 21207 I LixModule$Fakeable: [main] Custom granular phase guestLixManager_registerWithLixManager completed. Interval(startNanos=1777449085034000000ns, durationNanos=1000000ns)
+04-29 13:21:25.035 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.035 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.035 21207 21279 W ThreadPoolExecutor: [ConnectionMonitor-1] ConnectionStateChangedListener added to ConnectionMonitor, but ConnectionMonitor has not been started.
+04-29 13:21:25.036 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.037 21207 21254 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10040; state: ENABLED
+04-29 13:21:25.037 21207 21207 I OutputOptions: [main] Custom granular phase homeSharedPreferences-SharedPreferences completed. Interval(startNanos=1777449085036000000ns, durationNanos=1000000ns)
+04-29 13:21:25.038 21207 21277 D LixCacheManager: [Network-3] waitTillReady, type=0, isPersistentCache=true
+04-29 13:21:25.040 21207 21254 D WM-ForceStopRunnable: Found unfinished work, scheduling it.
+04-29 13:21:25.040 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.041 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.041 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.042 21207 21207 D AppLaunchRateLimiter: [main] shouldLimitAppLaunchNetworkCalls: S600
+04-29 13:21:25.042 21207 21207 D InfraAppLaunchOnAppProc: [main] onAppProcessStarted(): shouldLimitNetworkCalls=false
+04-29 13:21:25.042 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.042 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.042 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.042 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.042 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.042 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.043 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.043 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.043 21207 21207 D LixCacheManager: [main] waitTillReady, type=1, isPersistentCache=true
+04-29 13:21:25.053 21207 21254 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10040; state: ENABLED
+04-29 13:21:25.053 21207 21254 D WM-SystemJobScheduler: Scheduling work ID 8a5ab6cc-9d8e-4f48-a6a3-84e339eea9e2Job ID -2147482814
+04-29 13:21:25.055  1628  2872 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10040; state: ENABLED
+04-29 13:21:25.057 21207 21254 D WM-SystemJobScheduler: Scheduling work ID 9cf8727a-6b24-4965-a315-c9fd22b2aeb0Job ID -2147483118
+04-29 13:21:25.061 21207 21254 D WM-SystemJobScheduler: Scheduling work ID 1ac9c30a-7751-4bc2-a391-37975824aa7bJob ID -2147482848
+04-29 13:21:25.075 21207 21254 D WM-SystemJobScheduler: Scheduling work ID 16fca0eb-f852-4991-83c2-269ced1f0544Job ID -2147482972
+04-29 13:21:25.083 21207 21207 D EventBus: No subscribers registered for event class com.google.mlkit.vision.text.zzc
+04-29 13:21:25.083 21207 21207 D EventBus: No subscribers registered for event class org.greenrobot.eventbus.NoSubscriberEvent
+04-29 13:21:25.083 21207 21254 D WM-SystemJobScheduler: Scheduling work ID 7d72c471-aaea-470f-ba72-c73707bc1eddJob ID -2147482832
+04-29 13:21:25.087  2530 17431 D NetworkEvent: OplusNetworkEventCbProxy invoke.....onDnsEvent argslen:8
+04-29 13:21:25.096 21207 21254 D WM-SystemJobScheduler: Scheduling work ID cf4d28d7-30ca-4353-ae81-255e472ae864Job ID -2147482822
+04-29 13:21:25.109 21207 21254 D WM-SystemJobScheduler: Scheduling work ID af6ca597-d61a-453f-8172-87b36b3d18d3Job ID -2147482815
+04-29 13:21:25.112 21207 21207 D OplusActivityManager: get AMS extension: android.os.BinderProxy@3421165
+04-29 13:21:25.120 21207 21254 D WM-SystemJobScheduler: Scheduling work ID 2d5eff18-ad0c-4c84-a319-6327d4adbb5aJob ID -2147482816
+04-29 13:21:25.124 21207 21254 D WM-SystemJobScheduler: Scheduling work ID 9f4b7b54-da37-4e5d-af14-61e88fbb57e3Job ID -2147482824
+04-29 13:21:25.130 21207 21254 D WM-GreedyScheduler: Starting tracking for d937bea4-49ad-46d0-9d39-fc3a8e87d658,9f4b7b54-da37-4e5d-af14-61e88fbb57e3,af6ca597-d61a-453f-8172-87b36b3d18d3,ef8db305-6337-4683-bc3b-0a29fe451df1,2d5eff18-ad0c-4c84-a319-6327d4adbb5a,ebd16394-d616-4b11-95e4-eb084c4858bb,ee7a5bda-b0f8-46ee-a5e8-28375258d7e4,cf4d28d7-30ca-4353-ae81-255e472ae864
+04-29 13:21:25.136 21207 21302 D nativeloader: Load libpowerhalwrap_jni.so using system ns (caller=/system/framework/mediatek-framework.jar): ok
+04-29 13:21:25.137 21207 21302 I PowerHalWrapper: PowerHalWrapper.getInstance 
+04-29 13:21:25.137 21207 21207 I PowerHalWrapper: PowerHalWrapper.getInstance 
+04-29 13:21:25.139 21207 21207 I MSYNC3-VariableRefreshRate: Variable refreshrate is disabled
+04-29 13:21:25.149  1628  1628 W JobScheduler: Job didn't exist in JobStore: #com.linkedin.android/-2147482815
+04-29 13:21:25.159  1628  1628 W JobScheduler: Job didn't exist in JobStore: #com.linkedin.android/-2147482824
+04-29 13:21:25.165  1628  1628 W JobScheduler: Job didn't exist in JobStore: #com.linkedin.android/-2147482822
+04-29 13:21:25.171  1628  1628 W JobScheduler: Job didn't exist in JobStore: #com.linkedin.android/-2147482816
+04-29 13:21:25.176 21207 21307 D WM-ConstraintTracker: NetworkStateTracker24: initial state = NetworkState(isConnected=true, isValidated=true, isMetered=false, isNotRoaming=true, isBlocked=false)
+04-29 13:21:25.176 21207 21307 D WM-NetworkStateTracker: Registering network callback
+04-29 13:21:25.178  1628  2689 D ConnectivityService: requestNetwork for uid/pid:10040/21207 activeRequest: null callbackRequest: 3455 [NetworkRequest [ REQUEST id=3456, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP|BLK
+04-29 13:21:25.180 21207 21305 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemalarm.RescheduleReceiver
+04-29 13:21:25.180 21207 21249 D WM-NetworkStateTracker: Network capabilities changed: [ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=60000Kbps TransportInfo: <SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /192.168.1.101, Security type: 2, Supplicant state: COMPLETED, Wi-Fi standard: 5, RSSI: -47, Link speed: 433Mbps, Tx Link speed: 433Mbps, Max Supported Tx Link speed: 433Mbps, Rx Link speed: 390Mbps, Max Supported Rx Link speed: 433Mbps, Frequency: 5745MHz, Net ID: -1, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none><none>MLO Information: , AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>> SignalStrength: -47 UnderlyingNetworks: Null]
+04-29 13:21:25.180 21207 21305 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=ef8db305-6337-4683-bc3b-0a29fe451df1, generation=0)
+04-29 13:21:25.181 21207 21305 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=2d5eff18-ad0c-4c84-a319-6327d4adbb5a, generation=0)
+04-29 13:21:25.181  1628  2092 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=3456, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.181 21207 21305 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=cf4d28d7-30ca-4353-ae81-255e472ae864, generation=0)
+04-29 13:21:25.181 21207 21305 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=af6ca597-d61a-453f-8172-87b36b3d18d3, generation=0)
+04-29 13:21:25.181 21207 21305 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=d937bea4-49ad-46d0-9d39-fc3a8e87d658, generation=0)
+04-29 13:21:25.181  1628  2092 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3456, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.181 21207 21305 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=ee7a5bda-b0f8-46ee-a5e8-28375258d7e4, generation=0)
+04-29 13:21:25.181 21207 21305 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=ebd16394-d616-4b11-95e4-eb084c4858bb, generation=0)
+04-29 13:21:25.181 21207 21305 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=9f4b7b54-da37-4e5d-af14-61e88fbb57e3, generation=0)
+04-29 13:21:25.181  1628  2092 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3456, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.182  1628  2092 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3456, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.183 21207 21249 D WM-NetworkStateTracker: Network blocked status changed: false
+04-29 13:21:25.184  1628  2127 D ConnectivityService: NetReassign [3456 : null ΓåÆ 102] [c 1] [a 1] [i 4]
+04-29 13:21:25.187 21207 21207 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=cf4d28d7-30ca-4353-ae81-255e472ae864, generation=0)
+04-29 13:21:25.188 21207 21207 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=af6ca597-d61a-453f-8172-87b36b3d18d3, generation=0)
+04-29 13:21:25.188 21207 21207 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=2d5eff18-ad0c-4c84-a319-6327d4adbb5a, generation=0)
+04-29 13:21:25.189 21207 21305 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=ef8db305-6337-4683-bc3b-0a29fe451df1, generation=0)
+04-29 13:21:25.191 21207 21254 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=2d5eff18-ad0c-4c84-a319-6327d4adbb5a, generation=0)
+04-29 13:21:25.193 21207 21254 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=cf4d28d7-30ca-4353-ae81-255e472ae864, generation=0)
+04-29 13:21:25.193 21207 21207 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=9f4b7b54-da37-4e5d-af14-61e88fbb57e3, generation=0)
+04-29 13:21:25.201 21207 21254 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=af6ca597-d61a-453f-8172-87b36b3d18d3, generation=0)
+04-29 13:21:25.205 21207 21304 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=d937bea4-49ad-46d0-9d39-fc3a8e87d658, generation=0)
+04-29 13:21:25.207 21207 21304 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=ee7a5bda-b0f8-46ee-a5e8-28375258d7e4, generation=0)
+04-29 13:21:25.208 21207 21304 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=ebd16394-d616-4b11-95e4-eb084c4858bb, generation=0)
+04-29 13:21:25.209 21207 21304 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=9f4b7b54-da37-4e5d-af14-61e88fbb57e3, generation=0)
+04-29 13:21:25.210 21207 21304 D WM-Processor: Work WorkGenerationalId(workSpecId=cf4d28d7-30ca-4353-ae81-255e472ae864, generation=0) is already enqueued for processing
+04-29 13:21:25.211 21207 21254 D WM-Processor: Work WorkGenerationalId(workSpecId=af6ca597-d61a-453f-8172-87b36b3d18d3, generation=0) is already enqueued for processing
+04-29 13:21:25.212 21207 21254 D WM-Processor: Work WorkGenerationalId(workSpecId=2d5eff18-ad0c-4c84-a319-6327d4adbb5a, generation=0) is already enqueued for processing
+04-29 13:21:25.225 21207 21207 D WM-WorkerWrapper: Starting work for com.linkedin.tracking.grpc.transport.restproxy.worker.RestProxyWorker
+04-29 13:21:25.227 21207 21207 D WM-WorkerWrapper: Starting work for com.linkedin.android.litrackinglib.network.SendTrackingEventWorker
+04-29 13:21:25.228 21207 21207 D WM-WorkerWrapper: Starting work for com.linkedin.tracking.grpc.transport.restproxy.worker.RestProxyWorker
+04-29 13:21:25.229 21207 21304 D WM-Processor: Work WorkGenerationalId(workSpecId=9f4b7b54-da37-4e5d-af14-61e88fbb57e3, generation=0) is already enqueued for processing
+04-29 13:21:25.231 21207 21207 D WM-WorkerWrapper: Starting work for com.linkedin.lieventobservability.sync.TelemetryObserveWorker
+04-29 13:21:25.234 21207 21207 D WM-WorkerWrapper: Starting work for com.linkedin.tracking.grpc.transport.restproxy.worker.RestProxyWorker
+04-29 13:21:25.237 21207 21207 D WM-WorkerWrapper: Starting work for com.linkedin.tracking.grpc.transport.restproxy.worker.RestProxyWorker
+04-29 13:21:25.240 21207 21207 D WM-WorkerWrapper: Starting work for com.linkedin.tracking.grpc.transport.restproxy.worker.RestProxyWorker
+04-29 13:21:25.242 21207 21207 D WM-WorkerWrapper: Starting work for com.linkedin.android.segment.ChameleonPeriodicWork
+04-29 13:21:25.244 21207 21254 I WM-WorkerWrapper: Worker result FAILURE for Work [ id=af6ca597-d61a-453f-8172-87b36b3d18d3, tags={ com.linkedin.lieventobservability.sync.TelemetryObserveWorker,telemetry_observe_periodic_sync } ]
+04-29 13:21:25.248 21207 21254 I WM-WorkerWrapper: Worker result FAILURE for Work [ id=d937bea4-49ad-46d0-9d39-fc3a8e87d658, tags={ com.linkedin.tracking.grpc.transport.restproxy.worker.RestProxyWorker,grest_dispatch_all_batches } ]
+04-29 13:21:25.249 21207 21207 D WM-Processor: Processor af6ca597-d61a-453f-8172-87b36b3d18d3 executed; reschedule = false
+04-29 13:21:25.249 21207 21207 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=af6ca597-d61a-453f-8172-87b36b3d18d3, generation=0)
+04-29 13:21:25.251 21207 21207 D WM-SystemJobService: af6ca597-d61a-453f-8172-87b36b3d18d3 executed on JobScheduler
+04-29 13:21:25.251 21207 21207 D WM-Processor: Processor d937bea4-49ad-46d0-9d39-fc3a8e87d658 executed; reschedule = false
+04-29 13:21:25.251 21207 21254 I WM-WorkerWrapper: Worker result FAILURE for Work [ id=ef8db305-6337-4683-bc3b-0a29fe451df1, tags={ com.linkedin.tracking.grpc.transport.restproxy.worker.RestProxyWorker,grest_dispatch_all_batches } ]
+04-29 13:21:25.251 21207 21207 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=d937bea4-49ad-46d0-9d39-fc3a8e87d658, generation=0)
+04-29 13:21:25.251 21207 21207 D WM-SystemJobService: d937bea4-49ad-46d0-9d39-fc3a8e87d658 executed on JobScheduler
+04-29 13:21:25.255 21207 21254 I WM-WorkerWrapper: Worker result FAILURE for Work [ id=ebd16394-d616-4b11-95e4-eb084c4858bb, tags={ com.linkedin.tracking.grpc.transport.restproxy.worker.RestProxyWorker,grest_dispatch_all_batches } ]
+04-29 13:21:25.258 21207 21254 I WM-WorkerWrapper: Worker result FAILURE for Work [ id=ee7a5bda-b0f8-46ee-a5e8-28375258d7e4, tags={ com.linkedin.tracking.grpc.transport.restproxy.worker.RestProxyWorker,grest_dispatch_all_batches } ]
+04-29 13:21:25.259 21207 21207 D WM-Processor: Processor ef8db305-6337-4683-bc3b-0a29fe451df1 executed; reschedule = false
+04-29 13:21:25.259 21207 21207 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=ef8db305-6337-4683-bc3b-0a29fe451df1, generation=0)
+04-29 13:21:25.259 21207 21207 D WM-SystemJobService: ef8db305-6337-4683-bc3b-0a29fe451df1 executed on JobScheduler
+04-29 13:21:25.259 21207 21207 D WM-Processor: Processor ebd16394-d616-4b11-95e4-eb084c4858bb executed; reschedule = false
+04-29 13:21:25.259 21207 21207 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=ebd16394-d616-4b11-95e4-eb084c4858bb, generation=0)
+04-29 13:21:25.259 21207 21207 D WM-SystemJobService: ebd16394-d616-4b11-95e4-eb084c4858bb executed on JobScheduler
+04-29 13:21:25.260 21207 21207 D WM-Processor: Processor ee7a5bda-b0f8-46ee-a5e8-28375258d7e4 executed; reschedule = false
+04-29 13:21:25.260 21207 21304 I WM-WorkerWrapper: Worker result FAILURE for Work [ id=cf4d28d7-30ca-4353-ae81-255e472ae864, tags={ com.linkedin.tracking.grpc.transport.restproxy.worker.RestProxyWorker,grest_dispatch_all_batches } ]
+04-29 13:21:25.261 21207 21207 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=ee7a5bda-b0f8-46ee-a5e8-28375258d7e4, generation=0)
+04-29 13:21:25.261 21207 21207 D WM-SystemJobService: ee7a5bda-b0f8-46ee-a5e8-28375258d7e4 executed on JobScheduler
+04-29 13:21:25.262 21207 21207 D WM-Processor: Processor cf4d28d7-30ca-4353-ae81-255e472ae864 executed; reschedule = false
+04-29 13:21:25.262 21207 21207 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=cf4d28d7-30ca-4353-ae81-255e472ae864, generation=0)
+04-29 13:21:25.262 21207 21207 D WM-SystemJobService: cf4d28d7-30ca-4353-ae81-255e472ae864 executed on JobScheduler
+04-29 13:21:25.267 21207 21304 D WM-GreedyScheduler: Cancelling work ID af6ca597-d61a-453f-8172-87b36b3d18d3
+04-29 13:21:25.291  1628 21234 D VibratorManagerServiceExtImpl: is not PrebakedSegment
+04-29 13:21:25.291  1628 21234 D SystemVibratorExtImpl: convertToLinearVibration uid = 1000, opPkg = android, effect = Composed{segments=[Step{amplitude=0.0, frequencyHz=0.0, duration=0}, Step{amplitude=-1.0, frequencyHz=0.0, duration=200}, Step{amplitude=0.0, frequencyHz=0.0, duration=200}, Step{amplitude=-1.0, frequencyHz=0.0, duration=0}], repeat=-1}, attributes = VibrationAttributes: Usage=NOTIFICATION Audio Usage= USAGE_NOTIFICATION Flags=0
+04-29 13:21:25.291  1628 21234 D SystemVibratorExtImpl: no vibrator_lmvibrator or CTS vibration, do not convert
+04-29 13:21:25.291  1628 21234 I VibratorManagerServiceExtImpl: vibrate is uid=1000, pid=1628, opPkg=android, effect=Mono{mEffect=Composed{segments=[Step{amplitude=0.0, frequencyHz=0.0, duration=0}, Step{amplitude=-1.0, frequencyHz=0.0, duration=200}, Step{amplitude=0.0, frequencyHz=0.0, duration=200}, Step{amplitude=-1.0, frequencyHz=0.0, duration=0}], repeat=-1}}, attributes=VibrationAttributes: Usage=NOTIFICATION Audio Usage= USAGE_NOTIFICATION Flags=0, token=72679934
+04-29 13:21:25.292  1628 21234 D VibratorManagerServiceExtImpl: startCustomizeVibratorLocked id= 0,size=1
+04-29 13:21:25.292  1628 21234 D VibratorManagerServiceExtImpl: startCustomizeVibratorLocked withCallback=false
+04-29 13:21:25.293   980   980 I Vibrator: Vibrator on for timeoutMs: 200
+04-29 13:21:25.294   980   980 D Vibrator: Vibrator using LED trigger
+04-29 13:21:25.301 21207 21304 D WM-SystemJobScheduler: Scheduling work ID af6ca597-d61a-453f-8172-87b36b3d18d3Job ID -2147482815
+04-29 13:21:25.309 21207 21304 D WM-SystemJobScheduler: Scheduling work ID d937bea4-49ad-46d0-9d39-fc3a8e87d658Job ID -2147482809
+04-29 13:21:25.313 21207 21304 D WM-SystemJobScheduler: Scheduling work ID ef8db305-6337-4683-bc3b-0a29fe451df1Job ID -2147482808
+04-29 13:21:25.318 21207 21304 D WM-SystemJobScheduler: Scheduling work ID ebd16394-d616-4b11-95e4-eb084c4858bbJob ID -2147482807
+04-29 13:21:25.323 21207 21304 D WM-SystemJobScheduler: Scheduling work ID ee7a5bda-b0f8-46ee-a5e8-28375258d7e4Job ID -2147482806
+04-29 13:21:25.343  3801  3801 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+04-29 13:21:25.390 21207 21304 D WM-SystemJobScheduler: Scheduling work ID cf4d28d7-30ca-4353-ae81-255e472ae864Job ID -2147482822
+04-29 13:21:25.405 21207 21304 D WM-GreedyScheduler: Cancelling work ID d937bea4-49ad-46d0-9d39-fc3a8e87d658
+04-29 13:21:25.424 21207 21304 D WM-GreedyScheduler: Cancelling work ID ef8db305-6337-4683-bc3b-0a29fe451df1
+04-29 13:21:25.434 21207 21304 D WM-GreedyScheduler: Cancelling work ID ebd16394-d616-4b11-95e4-eb084c4858bb
+04-29 13:21:25.446 21207 21254 D WM-GreedyScheduler: Cancelling work ID ee7a5bda-b0f8-46ee-a5e8-28375258d7e4
+04-29 13:21:25.467 21207 21254 D WM-GreedyScheduler: Cancelling work ID cf4d28d7-30ca-4353-ae81-255e472ae864
+04-29 13:21:25.480 21207 21304 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=2d5eff18-ad0c-4c84-a319-6327d4adbb5a, tags={ com.linkedin.android.litrackinglib.network.SendTrackingEventWorker,period_sync_work } ]
+04-29 13:21:25.482 21207 21207 D WM-Processor: Processor 2d5eff18-ad0c-4c84-a319-6327d4adbb5a executed; reschedule = false
+04-29 13:21:25.483 21207 21207 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=2d5eff18-ad0c-4c84-a319-6327d4adbb5a, generation=0)
+04-29 13:21:25.483 21207 21207 D WM-SystemJobService: 2d5eff18-ad0c-4c84-a319-6327d4adbb5a executed on JobScheduler
+04-29 13:21:25.489 21207 21304 D WM-GreedyScheduler: Cancelling work ID 2d5eff18-ad0c-4c84-a319-6327d4adbb5a
+04-29 13:21:25.493   980   980 D Vibrator: Vibrator off
+04-29 13:21:25.493   980   980 D Vibrator: Vibrator using LED trigger
+04-29 13:21:25.516 21207 21304 D WM-SystemJobScheduler: Scheduling work ID 2d5eff18-ad0c-4c84-a319-6327d4adbb5aJob ID -2147482805
+04-29 13:21:25.535 21207 21305 D WM-SystemJobScheduler: Scheduling work ID f60900c4-9167-4cae-8f54-0db12acb7f6bJob ID -2147482804
+04-29 13:21:25.550 21207 21305 D WM-GreedyScheduler: Starting tracking for f60900c4-9167-4cae-8f54-0db12acb7f6b
+04-29 13:21:25.551 21207 21207 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=f60900c4-9167-4cae-8f54-0db12acb7f6b, generation=0)
+04-29 13:21:25.555 21207 21307 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=9f4b7b54-da37-4e5d-af14-61e88fbb57e3, tags={ com.linkedin.android.segment.ChameleonPeriodicWork } ]
+04-29 13:21:25.556 21207 21207 D WM-Processor: Processor 9f4b7b54-da37-4e5d-af14-61e88fbb57e3 executed; reschedule = false
+04-29 13:21:25.556 21207 21207 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=9f4b7b54-da37-4e5d-af14-61e88fbb57e3, generation=0)
+04-29 13:21:25.556 21207 21207 D WM-SystemJobService: 9f4b7b54-da37-4e5d-af14-61e88fbb57e3 executed on JobScheduler
+04-29 13:21:25.561 21207 21304 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=f60900c4-9167-4cae-8f54-0db12acb7f6b, generation=0)
+04-29 13:21:25.568 21207 21304 D WM-GreedyScheduler: Cancelling work ID 9f4b7b54-da37-4e5d-af14-61e88fbb57e3
+04-29 13:21:25.575 21207 21304 D WM-SystemJobScheduler: Scheduling work ID 9f4b7b54-da37-4e5d-af14-61e88fbb57e3Job ID -2147482824
+04-29 13:21:25.578 21207 21304 D WM-GreedyScheduler: Starting tracking for f60900c4-9167-4cae-8f54-0db12acb7f6b
+04-29 13:21:25.579 21207 21304 D WM-NetworkStateTracker: Unregistering network callback
+04-29 13:21:25.586 21207 21207 D WM-WorkerWrapper: Starting work for com.linkedin.android.litrackinglib.network.SendTrackingEventWorker
+04-29 13:21:25.589 21207 21254 D WM-ConstraintTracker: NetworkStateTracker24: initial state = NetworkState(isConnected=true, isValidated=true, isMetered=false, isNotRoaming=true, isBlocked=false)
+04-29 13:21:25.589 21207 21254 D WM-NetworkStateTracker: Registering network callback
+04-29 13:21:25.590  1628  2872 D ConnectivityService: requestNetwork for uid/pid:10040/21207 activeRequest: null callbackRequest: 3457 [NetworkRequest [ REQUEST id=3458, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP|BLK
+04-29 13:21:25.592 21207 21254 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=f60900c4-9167-4cae-8f54-0db12acb7f6b, generation=0)
+04-29 13:21:25.592 21207 21249 D WM-NetworkStateTracker: Network capabilities changed: [ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=60000Kbps TransportInfo: <SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /192.168.1.101, Security type: 2, Supplicant state: COMPLETED, Wi-Fi standard: 5, RSSI: -47, Link speed: 433Mbps, Tx Link speed: 433Mbps, Max Supported Tx Link speed: 433Mbps, Rx Link speed: 390Mbps, Max Supported Rx Link speed: 433Mbps, Frequency: 5745MHz, Net ID: -1, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none><none>MLO Information: , AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>> SignalStrength: -47 UnderlyingNetworks: Null]
+04-29 13:21:25.593 21207 21249 D WM-NetworkStateTracker: Network blocked status changed: false
+04-29 13:21:25.594 21207 21254 D WM-Processor: Work WorkGenerationalId(workSpecId=f60900c4-9167-4cae-8f54-0db12acb7f6b, generation=0) is already enqueued for processing
+04-29 13:21:25.596  1628  2092 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=3458, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.596  1628  2092 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3458, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.596  1628  2092 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3458, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.597  1628  2092 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3458, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10040 RequestorUid: 10040 RequestorPkg: com.linkedin.android UnderlyingNetworks: Null] ]
+04-29 13:21:25.598  1628  2127 D ConnectivityService: NetReassign [3458 : null ΓåÆ 102] [c 0] [a 3] [i 4]
+04-29 13:21:25.690  2515  2515 D OplusTelephonyController: onSignalStrengthChanged: SignalStrength=SignalStrength:{mCdma=CellSignalStrengthCdma: cdmaDbm=2147483647 cdmaEcio=2147483647 evdoDbm=2147483647 evdoEcio=2147483647 evdoSnr=2147483647 level=0,mGsm=CellSignalStrengthGsm: rssi=2147483647 ber=2147483647 mTa=2147483647 mLevel=0,mWcdma=CellSignalStrengthWcdma: ss=2147483647 ber=2147483647 rscp=2147483647 ecno=2147483647 level=0,mTdscdma=CellSignalStrengthTdscdma: rssi=2147483647 ber=2147483647 rscp=2147483647 level=0,mLte=CellSignalStrengthLte: rssi=-87 rsrp=-95 rsrq=-9 rssnr=16 cqiTableIndex=2147483647 cqi=0 ta=0 level=4 parametersUseForLevel=0,mNr=CellSignalStrengthNr:{ csiRsrp = 2147483647 csiRsrq = 2147483647 csiCqiTableIndex = 2147483647 csiCqiReport = [] ssRsrp = 2147483647 ssRsrq = 2147483647 ssSinr = 2147483647 level = 0 parametersUseForLevel = 0 },primary=CellSignalStrengthLte}, phoneId=0, mMtkLevel=0, mMtkRsrpOnly=false, mMtkLteRsrpThreshold=null, mMtkLteRssnrThreshold=null
+04-29 13:21:25.694   980   980 D Vibrator: Vibrator off
+04-29 13:21:25.694   980   980 D Vibrator: Vibrator using LED trigger
+04-29 13:21:25.863 21207 21305 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=f60900c4-9167-4cae-8f54-0db12acb7f6b, tags={ com.linkedin.android.litrackinglib.network.SendTrackingEventWorker,send_one_batch_events_work } ]
+04-29 13:21:25.868 21207 21207 D WM-Processor: Processor f60900c4-9167-4cae-8f54-0db12acb7f6b executed; reschedule = false
+04-29 13:21:25.868 21207 21207 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=f60900c4-9167-4cae-8f54-0db12acb7f6b, generation=0)
+04-29 13:21:25.868 21207 21207 D WM-SystemJobService: f60900c4-9167-4cae-8f54-0db12acb7f6b executed on JobScheduler
+04-29 13:21:25.891  1628  2689 D ConnectivityService: requestNetwork for uid/pid:10211/11486 activeRequest: null callbackRequest: 3459 [NetworkRequest [ REQUEST id=3460, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10211 RequestorUid: 10211 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|BLK
+04-29 13:21:25.897  1628  2092 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=3460, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10211 RequestorUid: 10211 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+04-29 13:21:25.898  1628  2092 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3460, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10211 RequestorUid: 10211 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+04-29 13:21:25.898  1628  2092 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3460, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10211 RequestorUid: 10211 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+04-29 13:21:25.898  1628  2092 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=3460, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10211 RequestorUid: 10211 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+04-29 13:21:25.899  2530 17431 D NetworkEvent: OplusNetworkEventCbProxy invoke.....onDnsEvent argslen:8
+04-29 13:21:25.901 21207 21305 D WM-GreedyScheduler: Cancelling work ID f60900c4-9167-4cae-8f54-0db12acb7f6b
+04-29 13:21:25.901  1628  2127 D ConnectivityService: NetReassign [3460 : null ΓåÆ 102] [c 1] [a 3] [i 3]
+04-29 13:21:25.913 21207 21305 D WM-NetworkStateTracker: Unregistering network callback
+04-29 13:21:25.943  1628  4521 W JobScheduler: Job didn't exist in JobStore: #com.google.android.apps.photos/555151437
+04-29 13:21:27.048 13565 16190 E IdleQueuePayloadBasedServiceLayer: Request empty, but still some servings left: 611952
+04-29 13:21:27.156 13565 16190 E IdleQueuePayloadBasedServiceLayer: Request empty, but still some servings left: -611952
+04-29 13:21:27.263 13565 28477 D CCodecBufferChannel: [c2.android.aac.decoder#926] DEBUG: elapsed: mInputMetEos 2, hasPendingOutputsInClient 0, n=1 [in=0 pipeline=0 out=2]
+04-29 13:21:27.263 13565 28477 D PipelineWatcher: [0xb400007841f6ae80] elapsed: mFramesInPipeline 2, n 2
+04-29 13:21:27.363 28051 28084 I com.whatsapp: Background concurrent copying GC freed 15MB AllocSpace bytes, 277(5668KB) LOS objects, 27% free, 63MB/87MB, paused 130us,81us total 247.913ms
+04-29 13:21:27.397  1628  1628 D NotificationService--OplusNotificationManagerServiceExtImpl: isForwardToAssistants: true, case : Is local notification
+04-29 13:21:27.397  1628  1628 D NotificationService: This application enqueue notifications is need postDelayed mcsAssistantDelayTime: 200
+04-29 13:21:27.446 11928 12006 W HidlServiceHelper: Failed to read virtual TLC buffer usage returns is NULLnull
+04-29 13:21:27.600  1628  1628 D NotificationService: vibrateLinearmotorIfNeed, content://settings/system/notification_sound
+04-29 13:21:27.603  1628  1628 I OplusStatusBarManagerServiceEnhance:  getTopIsFullscreen mTopIsFullscreen: false
+04-29 13:21:27.612  1628  1628 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+04-29 13:21:27.629   914   914 D vendor.oplus.hardware.charger@1.0-service: getChargerControl:
+04-29 13:21:27.634  2330  2330 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.whatsapp|5|null|10242
+04-29 13:21:27.635  2330  2330 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.whatsapp|5|null|10242
+04-29 13:21:27.642  2330  2655 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/com.whatsapp

@@ -1,0 +1,32 @@
+WatchAuth offline hotspot demo - YOUR CHECKLIST
+=============================================
+
+ALREADY RUNNING ON YOUR LAPTOP (done for you):
+  [x] Docker + MySQL (watchauth_mysql)
+  [x] Fabric test network (peers, orderer, watchauth chaincode v2.0)
+  [x] Spring Boot backend on port 8080 (all interfaces 0.0.0.0)
+  [x] Demo users: mfr / dist / ret  password: demo-pass
+  [x] WatchAuth app installed on phone (IV2201)
+
+YOU MUST DO (hotspot - I cannot do from here):
+  1. Spare phone: turn ON mobile hotspot
+  2. Laptop + demo phone: connect to that hotspot Wi-Fi
+  3. Laptop: run   ipconfig
+     Find IPv4 on hotspot adapter (often 192.168.43.x or 192.168.137.x)
+  4. Demo phone browser test:
+     http://<LAPTOP_IP>:8080/actuator/health
+     Must show: {"status":"UP"}
+  5. WatchAuth app Login screen -> Backend URL:
+     http://<LAPTOP_IP>:8080
+  6. Login: mfr / dist / ret  password: demo-pass
+
+Current home Wi-Fi laptop IP (if phone on same router): 192.168.1.104
+  Use: http://192.168.1.104:8080
+
+If health check fails on phone:
+  - Windows Security -> Firewall -> allow Java or port 8080 Private+Public
+  - Same hotspot for both devices
+  - Backend window must stay open (run-dev.ps1)
+
+Demo flow: mfr mint -> propose dist -> dist confirm seller+receiver ->
+           dist propose ret -> ret confirm seller+receiver -> ret sell

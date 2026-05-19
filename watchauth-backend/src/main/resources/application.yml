@@ -1,0 +1,50 @@
+server:
+  port: 8080
+  # Accept connections from phones on the same hotspot/LAN (not only localhost).
+  address: 0.0.0.0
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3307/watchauth?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: watchauth
+    password: watchauth_pass
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+fabric:
+  mspId: Org1MSP
+  channelName: mychannel
+  chaincodeName: watchauth
+  # Org MSP tree from fabric-samples/test-network (run the app with cwd = watchauth-backend so ../test-network resolves).
+  # FabricGatewayConfig does NOT use connection-org1.json; it builds the same peer target as that file (TLS to localhost:7051).
+  cryptoPath: ../test-network/organizations/peerOrganizations/org1.example.com
+  peerEndpoint: localhost:7051
+  # Must match the peer TLS cert when dialing localhost:7051 (test-network uses TLS on 7051 — do not set "plaintext" here).
+  overrideAuthority: peer0.org1.example.com
+
+security:
+  jwt:
+    # CHANGE THIS IN REAL DEPLOYMENTS
+    secret: "super-secret-demo-key-please-change-and-keep-64-bytes-long----------"
+    accessTtlMinutes: 60
+    refreshTtlDays: 7
+
+logging:
+  level:
+    root: INFO
+    org.hyperledger.fabric: INFO
+
+# Actuator: JwtFilter already permits /actuator/** without a Bearer token.
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+

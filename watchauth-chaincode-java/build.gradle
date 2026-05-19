@@ -1,0 +1,52 @@
+/*
+ * Gradle build file for WatchAuth Chaincode
+ * Required for Fabric deployment script
+ */
+
+plugins {
+    id 'com.gradleup.shadow' version '9.2.2'
+    id 'application'
+}
+
+group 'com.watchauth'
+version '1.0.0'
+
+dependencies {
+    // 2.4+ required for chaincode-as-a-service (CHAINCODE_SERVER_ADDRESS / NettyChaincodeServer); 2.2.x always used client mode (connectToPeer).
+    implementation 'org.hyperledger.fabric-chaincode-java:fabric-chaincode-shim:2.5.8'
+    implementation 'com.owlike:genson:1.6'
+    implementation 'org.slf4j:slf4j-api:2.0.13'
+    runtimeOnly 'ch.qos.logback:logback-classic:1.5.6'
+    // Override missing Everit JSON Schema
+    implementation 'com.github.everit-org.json-schema:org.everit.json.schema:1.12.1'
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url 'https://jitpack.io'
+    }
+}
+
+compileJava {
+    options.release = 17
+}
+
+application {
+    mainClass = 'org.hyperledger.fabric.contract.ContractRouter'
+}
+
+shadowJar {
+    archiveBaseName = 'chaincode'
+    archiveVersion = ''
+    archiveClassifier = ''
+
+    duplicatesStrategy = DuplicatesStrategy.INCLUDE
+    mergeServiceFiles()
+
+    manifest {
+        attributes 'Main-Class': 'org.hyperledger.fabric.contract.ContractRouter'
+    }
+}
+
+installDist.dependsOn shadowJar
